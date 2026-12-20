@@ -1,0 +1,100 @@
+{
+  "items": [
+    {
+      "period": "2004",
+      "title": "國立成功大學醫學工程研究所博士",
+      "titleEn": "Ph.D., Biomedical Engineering, National Cheng Kung University",
+      "kind": "學歷"
+    },
+    {
+      "period": "1999",
+      "title": "國立成功大學醫學工程研究所碩士",
+      "titleEn": "M.S., Biomedical Engineering, National Cheng Kung University",
+      "kind": "學歷"
+    },
+    {
+      "period": "1997",
+      "title": "國立成功大學機械工程學系學士",
+      "titleEn": "B.S., Mechanical Engineering, National Cheng Kung University",
+      "kind": "學歷"
+    },
+    {
+      "period": "2025–",
+      "title": "義守大學學務長",
+      "titleEn": "Dean of Student Affairs, I-Shou University",
+      "kind": "經歷"
+    },
+    {
+      "period": "2025–",
+      "title": "臺灣生物力學學會理事長",
+      "titleEn": "President, Taiwan Society of Biomechanics",
+      "kind": "經歷"
+    },
+    {
+      "period": "2025–",
+      "title": "臺灣生物醫學工程學會理事",
+      "titleEn": "Director, Taiwan Society of Biomedical Engineering",
+      "kind": "經歷"
+    },
+    {
+      "period": "2025–2026",
+      "title": "義守大學副學務長",
+      "titleEn": "Deputy Dean of Student Affairs, I-Shou University",
+      "kind": "經歷"
+    },
+    {
+      "period": "2025–2026",
+      "title": "義守大學醫學科技學院代理院長",
+      "titleEn": "Acting Dean, College of Medical Science and Technology, I-Shou University",
+      "kind": "經歷"
+    },
+    {
+      "period": "2023–2025",
+      "title": "國科會工程處生醫工程學門審查委員",
+      "titleEn": "Reviewer, Biomedical Engineering Division, NSTC",
+      "kind": "經歷"
+    },
+    {
+      "period": "2021–2025",
+      "title": "義守大學生物醫學工程學系主任",
+      "titleEn": "Chair, Biomedical Engineering, I-Shou University",
+      "kind": "經歷"
+    },
+    {
+      "period": "2021–2025",
+      "title": "義守大學生物技術與醫學工程中心主任",
+      "titleEn": "Director, Center for Biotechnology and Biomedical Engineering, I-Shou University",
+      "kind": "經歷"
+    },
+    {
+      "period": "2019–2025",
+      "title": "臺灣生物力學學會常務理事",
+      "titleEn": "Executive Director, Taiwan Society of Biomechanics",
+      "kind": "經歷"
+    },
+    {
+      "period": "2017–2025",
+      "title": "衛生福利部食品藥物管理署醫療器材法規資深專家",
+      "titleEn": "Senior Regulatory Specialist for Medical Devices, Taiwan FDA",
+      "kind": "經歷"
+    },
+    {
+      "period": "2017–2019",
+      "title": "臺灣生物力學學會秘書長",
+      "titleEn": "Secretary-General, Taiwan Society of Biomechanics",
+      "kind": "經歷"
+    },
+    {
+      "period": "2015–2022",
+      "title": "義守大學生物醫學工程學系副教授",
+      "titleEn": "Associate Professor, Biomedical Engineering, I-Shou University",
+      "kind": "經歷"
+    },
+    {
+      "period": "2004–2015",
+      "title": "義守大學生物醫學工程學系助理教授",
+      "titleEn": "Assistant Professor, Biomedical Engineering, I-Shou University",
+      "kind": "經歷"
+    }
+  ]
+}

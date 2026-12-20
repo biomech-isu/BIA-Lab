@@ -1,0 +1,22 @@
+{
+  "items": [
+    {
+      "title": "大學部專題",
+      "titleEn": "Undergraduate projects",
+      "body": "歡迎大二升大三的同學，每年招收至多 8 位。第二學期結束前會舉辦實驗室說明會。",
+      "bodyEn": "We welcome up to eight students entering their third year. An information session takes place before the end of the second semester."
+    },
+    {
+      "title": "碩士班與博士班",
+      "titleEn": "Graduate research",
+      "body": "鼓勵在校生申請五年一貫學程。博士班申請者請先與指導教授預約面談。",
+      "bodyEn": "Current students are encouraged to explore the five-year combined degree program. Doctoral applicants should arrange an interview with Prof. Lin."
+    },
+    {
+      "title": "實作與研究討論",
+      "titleEn": "Hands-on training",
+      "body": "專題涵蓋骨科、牙科與運動科學。學生練習 CAD／CAE、力學實驗與積層製造，並在定期會議討論研究方向與進度。",
+      "bodyEn": "Projects span orthopedics, dentistry and sports science. Students practice CAD/CAE, mechanical testing and additive manufacturing, and discuss progress at regular lab meetings."
+    }
+  ]
+}

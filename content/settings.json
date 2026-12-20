@@ -1,0 +1,17 @@
+{
+  "title": "生物力學創新應用實驗室",
+  "titleEn": "Biomechanics Innovation & Application Lab",
+  "intro": "骨釘要放在哪裡，骨折才更穩固？我們從臨床問題出發，用電腦模擬與力學實驗，研究醫療器材的設計如何影響骨骼受力。",
+  "introEn": "How does screw placement affect fracture stability? We use computer models and mechanical tests to study how medical devices transfer loads to bone.",
+  "school": "義守大學生物醫學工程學系",
+  "schoolEn": "Department of Biomedical Engineering, I-Shou University",
+  "address": "高雄市燕巢區義大路 8 號，義守大學醫學院區",
+  "addressEn": "Medical Campus, 8 Yida Road, Yanchao District, Kaohsiung 82445, Taiwan",
+  "email": "tslin@isu.edu.tw",
+  "phone": "+886 7 615 1100 ext. 7463",
+  "hero": "uploads/spine.png",
+  "credit": "AI 繪製的椎骨與網格示意圖",
+  "creditEn": "AI illustration of a vertebra and mesh",
+  "mission": "學生從設計骨板、植入物或矯具開始，建立模型、製作原型，再用力學試驗檢查設計是否達到預期。",
+  "missionEn": "Students model plates, implants or orthoses, build prototypes and evaluate them in mechanical tests."
+}

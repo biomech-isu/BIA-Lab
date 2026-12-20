@@ -1,0 +1,5 @@
+dist/
+
+*.pdf
+*.PDF
+BIA_Studio*.html

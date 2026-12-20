@@ -1,0 +1,475 @@
+media:
+  input: uploads
+  output: /uploads
+  rename: safe
+content:
+- name: settings
+  label: 首頁與聯絡
+  type: file
+  path: content/settings.json
+  fields:
+  - name: title
+    label: 中文名稱
+    type: string
+    required: true
+  - name: titleEn
+    label: 英文名稱
+    type: string
+    required: true
+  - name: school
+    label: 所屬單位
+    type: string
+    required: true
+  - name: schoolEn
+    label: Affiliation
+    type: string
+    required: true
+  - name: intro
+    label: 首頁簡介
+    type: text
+    required: true
+  - name: introEn
+    label: 英文簡介
+    type: text
+    required: true
+  - name: mission
+    label: 培育理念
+    type: text
+    required: true
+  - name: missionEn
+    label: 英文理念
+    type: text
+    required: true
+  - name: address
+    label: 地址
+    type: string
+    required: true
+  - name: addressEn
+    label: 英文地址
+    type: string
+    required: true
+  - name: email
+    label: 電子信箱
+    type: string
+    required: true
+  - name: phone
+    label: 電話
+    type: string
+    required: true
+  - name: hero
+    label: 首頁圖片
+    type: image
+    required: true
+  - name: credit
+    label: 圖片說明
+    type: string
+    required: true
+  - name: creditEn
+    label: 英文圖片說明
+    type: string
+    required: true
+  - name: img1
+    label: 實驗室直式照
+    type: image
+    required: false
+  - name: img2
+    label: 招募直式照
+    type: image
+    required: false
+- name: prof
+  label: 指導教授
+  type: file
+  path: content/prof.json
+  fields:
+  - name: title
+    label: 中文名稱
+    type: string
+    required: true
+  - name: titleEn
+    label: 英文名稱
+    type: string
+    required: true
+  - name: body
+    label: 中文介紹
+    type: text
+    required: true
+  - name: bodyEn
+    label: 英文介紹
+    type: text
+    required: true
+  - name: photo
+    label: 照片
+    type: image
+    required: true
+  - name: interests
+    label: 研究專長
+    type: text
+    required: true
+  - name: interestsEn
+    label: 英文專長
+    type: text
+    required: true
+  - name: societies
+    label: 學會會員（用／分隔）
+    type: string
+    required: true
+- name: timeline
+  label: 學歷與經歷
+  type: file
+  path: content/timeline.json
+  fields:
+  - name: items
+    label: 學歷與經歷
+    type: object
+    list: true
+    fields:
+    - name: title
+      label: 中文名稱
+      type: string
+      required: true
+    - name: titleEn
+      label: 英文名稱
+      type: string
+      required: true
+    - name: period
+      label: 起訖年
+      type: string
+      required: true
+    - name: kind
+      label: 類型
+      type: select
+      required: true
+      options:
+        values:
+        - 學歷
+        - 經歷
+- name: research
+  label: 研究案例
+  type: file
+  path: content/research.json
+  fields:
+  - name: items
+    label: 研究案例
+    type: object
+    list: true
+    fields:
+    - name: title
+      label: 中文名稱
+      type: string
+      required: true
+    - name: titleEn
+      label: 英文名稱
+      type: string
+      required: true
+    - name: body
+      label: 中文介紹
+      type: text
+      required: true
+    - name: bodyEn
+      label: 英文介紹
+      type: text
+      required: true
+    - name: area
+      label: 領域
+      type: select
+      required: true
+      options:
+        values: &id001
+        - 骨科創傷
+        - 脊椎
+        - 牙科
+        - 顱顏重建
+        - 醫材開發
+        - 研究方法
+        - 生醫材料
+    - name: doi
+      label: DOI（空格分隔）
+      type: string
+      required: false
+    - name: featured
+      label: 首頁精選
+      type: boolean
+      required: false
+    - name: captions
+      label: 三張圖說（用／分隔）
+      type: string
+      required: true
+    - name: captionsEn
+      label: 英文圖說（用／分隔）
+      type: string
+      required: true
+    - name: img1
+      label: 圖片一
+      type: image
+      required: false
+    - name: img2
+      label: 圖片二
+      type: image
+      required: false
+    - name: img3
+      label: 圖片三
+      type: image
+      required: false
+- name: papers
+  label: 論文資料庫
+  type: file
+  path: content/papers.json
+  fields:
+  - name: items
+    label: 論文資料庫
+    type: object
+    list: true
+    fields:
+    - name: title
+      label: 論文題名
+      type: string
+      required: true
+    - name: authors
+      label: 作者
+      type: string
+      required: true
+    - name: venue
+      label: 期刊或會議完整出處
+      type: string
+      required: true
+    - name: year
+      label: 年份
+      type: string
+      required: true
+    - name: kind
+      label: 類別
+      type: select
+      required: true
+      options:
+        values:
+        - Journal
+        - Conference
+    - name: area
+      label: 領域
+      type: select
+      required: true
+      options:
+        values: *id001
+    - name: doi
+      label: DOI
+      type: string
+      required: false
+    - name: featured
+      label: 教授代表作
+      type: boolean
+      required: false
+- name: equipment
+  label: 設備與軟體
+  type: file
+  path: content/equipment.json
+  fields:
+  - name: items
+    label: 設備與軟體
+    type: object
+    list: true
+    fields:
+    - name: title
+      label: 中文名稱
+      type: string
+      required: true
+    - name: titleEn
+      label: 英文名稱
+      type: string
+      required: true
+    - name: body
+      label: 中文介紹
+      type: text
+      required: true
+    - name: bodyEn
+      label: 英文介紹
+      type: text
+      required: true
+    - name: captions
+      label: 三張圖說（用／分隔）
+      type: string
+      required: true
+    - name: captionsEn
+      label: 英文圖說（用／分隔）
+      type: string
+      required: true
+    - name: img1
+      label: 圖片一
+      type: image
+      required: false
+    - name: img2
+      label: 圖片二
+      type: image
+      required: false
+    - name: img3
+      label: 圖片三
+      type: image
+      required: false
+- name: join
+  label: 學生招募
+  type: file
+  path: content/join.json
+  fields:
+  - name: items
+    label: 學生招募
+    type: object
+    list: true
+    fields:
+    - name: title
+      label: 中文名稱
+      type: string
+      required: true
+    - name: titleEn
+      label: 英文名稱
+      type: string
+      required: true
+    - name: body
+      label: 中文介紹
+      type: text
+      required: true
+    - name: bodyEn
+      label: 英文介紹
+      type: text
+      required: true
+- name: news
+  label: 消息與活動
+  type: file
+  path: content/news.json
+  fields:
+  - name: items
+    label: 消息與活動
+    type: object
+    list: true
+    fields:
+    - name: title
+      label: 中文名稱
+      type: string
+      required: true
+    - name: titleEn
+      label: 英文名稱
+      type: string
+      required: true
+    - name: body
+      label: 中文介紹
+      type: text
+      required: true
+    - name: bodyEn
+      label: 英文介紹
+      type: text
+      required: true
+    - name: date
+      label: 日期（YYYY-MM-DD）
+      type: string
+      required: true
+    - name: img1
+      label: 活動照
+      type: image
+      required: false
+- name: members
+  label: 成員與校友
+  type: file
+  path: content/members.json
+  fields:
+  - name: items
+    label: 成員與校友
+    type: object
+    list: true
+    fields:
+    - name: title
+      label: 中文名稱
+      type: string
+      required: true
+    - name: titleEn
+      label: 英文名稱
+      type: string
+      required: true
+    - name: role
+      label: 身分
+      type: string
+      required: true
+    - name: roleEn
+      label: 英文身分
+      type: string
+      required: true
+    - name: body
+      label: 研究題目
+      type: text
+      required: false
+    - name: bodyEn
+      label: 英文題目
+      type: text
+      required: false
+    - name: photo
+      label: 照片
+      type: image
+      required: false
+- name: projects
+  label: 研究計畫
+  type: file
+  path: content/projects.json
+  fields:
+  - name: items
+    label: 研究計畫
+    type: object
+    list: true
+    fields:
+    - name: title
+      label: 中文名稱
+      type: string
+      required: true
+    - name: titleEn
+      label: 英文名稱
+      type: string
+      required: true
+    - name: body
+      label: 中文介紹
+      type: text
+      required: true
+    - name: bodyEn
+      label: 英文介紹
+      type: text
+      required: true
+    - name: period
+      label: 執行期間
+      type: string
+      required: true
+- name: life
+  label: 實驗室生活
+  type: file
+  path: content/life.json
+  fields:
+  - name: title
+    label: 中文名稱
+    type: string
+    required: true
+  - name: titleEn
+    label: 英文名稱
+    type: string
+    required: true
+  - name: body
+    label: 中文介紹
+    type: text
+    required: true
+  - name: bodyEn
+    label: 英文介紹
+    type: text
+    required: true
+  - name: captions
+    label: 三張圖說（用／分隔）
+    type: string
+    required: true
+  - name: captionsEn
+    label: 英文圖說（用／分隔）
+    type: string
+    required: true
+  - name: img1
+    label: 圖片一
+    type: image
+    required: false
+  - name: img2
+    label: 圖片二
+    type: image
+    required: false
+  - name: img3
+    label: 圖片三
+    type: image
+    required: false

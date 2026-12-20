@@ -1,0 +1,44 @@
+{
+  "items": [
+    {
+      "title": "Instron E-3000plus 雙軸疲勞試驗機",
+      "titleEn": "Instron E-3000plus biaxial test system",
+      "body": "用於軸向拉壓、扭轉及循環疲勞試驗，評估骨板、骨釘與人工牙根。",
+      "bodyEn": "Axial, torsional and cyclic testing of plates, screws and dental implants.",
+      "captions": "設備全貌／操作細節／試件或成品",
+      "captionsEn": "Equipment／Setup／Specimen"
+    },
+    {
+      "title": "ANSYS Workbench",
+      "titleEn": "ANSYS Workbench",
+      "body": "模擬植入物受力、最佳化多孔結構，並分析流體與結構間的交互作用。",
+      "bodyEn": "Implant mechanics, porous structure optimization and fluid–structure interaction.",
+      "captions": "建模畫面／參數設定／輸出結果",
+      "captionsEn": "Model／Settings／Output"
+    },
+    {
+      "title": "Creo",
+      "titleEn": "Creo",
+      "body": "建立參數化植入物、矯具與測試治具模型。",
+      "bodyEn": "Parametric design of implants, orthoses and test fixtures.",
+      "captions": "建模畫面／參數設定／輸出結果",
+      "captionsEn": "Model／Settings／Output"
+    },
+    {
+      "title": "FDM 與光固化 3D 列印機",
+      "titleEn": "FDM and resin 3D printers",
+      "body": "以 Infinity X1、Phrozen 等設備製作醫材原型與復健輔具。",
+      "bodyEn": "Medical device and rehabilitation prototypes made with Infinity X1 and Phrozen printers.",
+      "captions": "設備全貌／操作細節／試件或成品",
+      "captionsEn": "Equipment／Setup／Specimen"
+    },
+    {
+      "title": "EinScan H 手持式 3D 掃描器",
+      "titleEn": "EinScan H handheld 3D scanner",
+      "body": "擷取體表輪廓、骨標本與石膏模型的幾何形狀，供客製化設計使用。",
+      "bodyEn": "Digitization of body contours, bone specimens and casts for custom designs.",
+      "captions": "設備全貌／操作細節／試件或成品",
+      "captionsEn": "Equipment／Setup／Specimen"
+    }
+  ]
+}
