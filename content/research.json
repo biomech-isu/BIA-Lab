@@ -1,15 +1,18 @@
 {
   "items": [
     {
-      "title": "鎖定式骨板作為外固定器",
-      "titleEn": "Locking plates as external fixators",
+      "title": "鎖定式骨板作為外固定器 (External Locking Plate, ELP)",
+      "titleEn": "Locking plates as external fixators  (External Locking Plate, ELP)",
       "body": "當骨折合併嚴重軟組織損傷，骨板能否放在體外維持固定？我們結合有限元素分析和力學測試，評估外置鎖定式骨板的固定穩定性。",
       "bodyEn": "Can a plate outside the body stabilize a fracture when soft tissue is severely injured? We use finite element analysis and mechanical tests to evaluate external locking plates.",
       "area": "骨科創傷",
       "doi": "10.1016/j.injury.2013.04.023 10.1016/j.injury.2016.11.031",
       "featured": true,
-      "captions": "骨折模型／外置骨板／力學測試",
-      "captionsEn": "Fracture model／External plate／Mechanical test"
+      "captions": "ELF有限元素分析模型／脛骨開放性骨折示意圖／力學測試",
+      "captionsEn": "ELP FE model／ELP fixation／Mechanical test",
+      "img1": "/uploads/elf-1-1800x1200.jpg",
+      "img2": "/uploads/lcp-external-fixator-labeled.jpg",
+      "img3": "/uploads/elf-3-1800x1200.jpg"
     },
     {
       "title": "舟狀骨腰部骨折的骨釘位置",
@@ -20,7 +23,7 @@
       "doi": "10.3390/app10238592",
       "featured": true,
       "captions": "自主研發骨釘植入瞄準器／骨釘位置X光片／下壓測試",
-      "captionsEn": "Scaphoid／Screw position／Stiffness",
+      "captionsEn": "Aiming device／X-ray of Headless Screw fixation／Compressive test",
       "img1": "/uploads/fig1-1800x1200.jpg",
       "img2": "/uploads/fig2-2x2-1800x1200.jpg",
       "img3": "/uploads/fig3-1800x1200.jpg"
