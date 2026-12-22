@@ -632,5 +632,88 @@
         "required": false
       }
     ]
+  },
+  "patents": {
+    "name": "專利",
+    "list": true,
+    "fields": [
+      {
+        "name": "title",
+        "label": "專利名稱",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "titleEn",
+        "label": "英文名稱",
+        "type": "string",
+        "required": false
+      },
+      {
+        "name": "authors",
+        "label": "發明人",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "holder",
+        "label": "申請人或專利權人",
+        "type": "string",
+        "required": false
+      },
+      {
+        "name": "country",
+        "label": "國家或地區",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "number",
+        "label": "專利號或公開號",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "year",
+        "label": "公告或公開年份（西元四位數）",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "status",
+        "label": "收錄類別",
+        "type": "select",
+        "required": true,
+        "options": {
+          "values": [
+            "已公告",
+            "申請公開"
+          ]
+        }
+      },
+      {
+        "name": "area",
+        "label": "領域",
+        "type": "select",
+        "required": true,
+        "options": {
+          "values": [
+            "骨科創傷",
+            "脊椎",
+            "牙科",
+            "顱顏重建",
+            "醫材開發",
+            "研究方法",
+            "生醫材料"
+          ]
+        }
+      },
+      {
+        "name": "url",
+        "label": "專利資料連結（https）",
+        "type": "string",
+        "required": false
+      }
+    ]
   }
 }
