@@ -6,10 +6,10 @@
       "body": "當骨折合併嚴重軟組織損傷，骨板能否放在體外維持固定？我們結合有限元素分析和力學測試，評估外置鎖定式骨板的固定穩定性。",
       "bodyEn": "Can a plate outside the body stabilize a fracture when soft tissue is severely injured? We use finite element analysis and mechanical tests to evaluate external locking plates.",
       "area": "骨科創傷",
-      "captions": "骨折模型／外置骨板／力學測試",
-      "captionsEn": "Fracture model／External plate／Mechanical test",
       "doi": "10.1016/j.injury.2013.04.023 10.1016/j.injury.2016.11.031",
-      "featured": false
+      "featured": true,
+      "captions": "骨折模型／外置骨板／力學測試",
+      "captionsEn": "Fracture model／External plate／Mechanical test"
     },
     {
       "title": "舟狀骨腰部骨折的骨釘位置",
@@ -17,10 +17,13 @@
       "body": "在八對大體試件中，中央與偏心固定的勁度中位數分別為 74.10 與 29.39 N/mm。這項比較也記錄了破壞荷重與失效模式。",
       "bodyEn": "In eight pairs of cadaveric specimens, median stiffness was 74.10 N/mm for central fixation and 29.39 N/mm for eccentric fixation. We also recorded failure loads and modes.",
       "area": "骨科創傷",
-      "captions": "舟狀骨／骨釘位置／勁度比較",
-      "captionsEn": "Scaphoid／Screw position／Stiffness",
       "doi": "10.3390/app10238592",
-      "featured": true
+      "featured": true,
+      "captions": "自主研發骨釘植入瞄準器／骨釘位置X光片／下壓測試",
+      "captionsEn": "Scaphoid／Screw position／Stiffness",
+      "img1": "/uploads/fig1-1800x1200.jpg",
+      "img2": "/uploads/fig2-2x2-1800x1200.jpg",
+      "img3": "/uploads/fig3-1800x1200.jpg"
     },
     {
       "title": "脊椎後固定器與鏤空融合器設計",
@@ -28,10 +31,9 @@
       "body": "以有限元素分析比較不同後固定器及融合器設計，觀察植入物在受力時的應力與變形。",
       "bodyEn": "We compare stress and deformation in posterior fixation systems and hollow spinal cages using finite element analysis.",
       "area": "脊椎",
+      "featured": false,
       "captions": "脊椎模型／融合器設計／分析結果",
-      "captionsEn": "Spinal model／Cage design／Simulation",
-      "doi": "",
-      "featured": false
+      "captionsEn": "Spinal model／Cage design／Simulation"
     },
     {
       "title": "骨質密度與椎弓根骨釘固定強度",
@@ -39,10 +41,9 @@
       "body": "在不同骨質密度下進行拉拔試驗，量測固定勁度及最大拉拔荷重，並觀察失效模式。",
       "bodyEn": "Pullout tests at different bone densities measure stiffness and peak pullout load and reveal failure patterns.",
       "area": "脊椎",
+      "featured": false,
       "captions": "試件／拉拔治具／失效模式",
-      "captionsEn": "Specimens／Pullout fixture／Failure modes",
-      "doi": "",
-      "featured": false
+      "captionsEn": "Specimens／Pullout fixture／Failure modes"
     },
     {
       "title": "積層製造人工牙根的力學測試",
@@ -50,10 +51,9 @@
       "body": "以靜態與疲勞測試比較人工牙根設計，疲勞試驗參考 ISO 14801。",
       "bodyEn": "We compare implant designs using static and fatigue tests, with ISO 14801 as a reference for fatigue testing.",
       "area": "牙科",
+      "featured": false,
       "captions": "植體設計／測試治具／破壞位置",
-      "captionsEn": "Implant／Fixture／Failure location",
-      "doi": "",
-      "featured": false
+      "captionsEn": "Implant／Fixture／Failure location"
     },
     {
       "title": "All-on-4 全口植牙的植體傾角",
@@ -61,10 +61,10 @@
       "body": "模型分別施加 200 N 垂直與 250 N 斜向負荷。在斜向負荷下，調整傾角後的模型顯示植體周圍應力降低約 4–16%，整體位移降低約 11%。",
       "bodyEn": "We modeled vertical (200 N) and oblique (250 N) loading. Under oblique loading, optimized angles reduced peri-implant stress by about 4–16% and overall displacement by about 11% in the model.",
       "area": "牙科",
-      "captions": "全口模型／植體傾角／應力分布",
-      "captionsEn": "Full arch／Implant angles／Stress map",
       "doi": "10.1016/j.jds.2026.01.017",
-      "featured": true
+      "featured": true,
+      "captions": "全口模型／植體傾角／應力分布",
+      "captionsEn": "Full arch／Implant angles／Stress map"
     },
     {
       "title": "齒顎矯正微型骨釘的植入參數",
@@ -72,10 +72,10 @@
       "body": "27 組模型比較外露長度、植入角度與矯正力方向。在這組模型中，外露長度對周圍皮質骨應力的貢獻率為 82.35%。",
       "bodyEn": "Across 27 models varying exposed length, insertion angle and force direction, exposed length accounted for 82.35% of the variation in surrounding cortical bone stress.",
       "area": "牙科",
-      "captions": "骨釘模型／受力方向／皮質骨應力",
-      "captionsEn": "Miniscrew／Force direction／Cortical stress",
       "doi": "10.1016/j.ajodo.2012.09.012",
-      "featured": false
+      "featured": false,
+      "captions": "骨釘模型／受力方向／皮質骨應力",
+      "captionsEn": "Miniscrew／Force direction／Cortical stress"
     },
     {
       "title": "下顎骨缺損的客製化重建骨板",
@@ -83,10 +83,10 @@
       "body": "結合有限元素分析及體外實驗，比較 3D 列印鈦合金骨板與傳統骨板。研究探討骨板長度、厚度與骨質如何影響骨板應力及周圍骨骼應變。",
       "bodyEn": "We compare printed titanium alloy plates with conventional plates in simulations and bench tests, examining how plate length, thickness and bone quality affect plate stress and bone strain.",
       "area": "顱顏重建",
-      "captions": "缺損模型／重建骨板／骨骼應變",
-      "captionsEn": "Defect model／Plate／Bone strain",
       "doi": "10.1016/j.joms.2021.11.022",
-      "featured": true
+      "featured": true,
+      "captions": "缺損模型／重建骨板／骨骼應變",
+      "captionsEn": "Defect model／Plate／Bone strain"
     },
     {
       "title": "下顎髁突頸部骨折的單板與雙板固定",
@@ -94,10 +94,10 @@
       "body": "比較一片長骨板與兩片短骨板。人工下顎骨壓縮試驗中，雙短骨板組的骨折前側位移較小（p = 0.043）。",
       "bodyEn": "We compared one long plate with two short plates. In compression tests on synthetic mandibles, two short plates produced less anterior fracture displacement (p = 0.043).",
       "area": "顱顏重建",
-      "captions": "髁突頸部／固定方式／位移比較",
-      "captionsEn": "Condylar neck／Fixation／Displacement",
       "doi": "10.3390/bioengineering11070704",
-      "featured": false
+      "featured": false,
+      "captions": "髁突頸部／固定方式／位移比較",
+      "captionsEn": "Condylar neck／Fixation／Displacement"
     },
     {
       "title": "3D 列印客製化矯具",
@@ -105,10 +105,9 @@
       "body": "從人體幾何建模出發，利用有限元素分析與拓樸最佳化，評估減輕重量時如何維持結構勁度與強度。",
       "bodyEn": "Starting with anatomical geometry, we use finite element analysis and topology optimization to explore lighter orthoses while preserving stiffness and strength.",
       "area": "醫材開發",
+      "featured": false,
       "captions": "人體建模／最佳化設計／列印成品",
-      "captionsEn": "Anatomy／Optimized design／Printed orthosis",
-      "doi": "",
-      "featured": false
+      "captionsEn": "Anatomy／Optimized design／Printed orthosis"
     },
     {
       "title": "以體外力學實驗驗證有限元素模型",
@@ -116,10 +115,9 @@
       "body": "對照壓縮、彎曲、扭轉及疲勞試驗，讓模型與試件採用一致的負荷條件及量測指標，再比較預測值與實測值。",
       "bodyEn": "We match loading conditions and outcome measures across simulations and compression, bending, torsion and fatigue tests before comparing predictions with measurements.",
       "area": "研究方法",
+      "featured": false,
       "captions": "網格與邊界／實驗架設／預測與實測",
-      "captionsEn": "Mesh and constraints／Test setup／Predicted vs. measured",
-      "doi": "",
-      "featured": false
+      "captionsEn": "Mesh and constraints／Test setup／Predicted vs. measured"
     }
   ]
 }
