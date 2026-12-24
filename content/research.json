@@ -61,13 +61,16 @@
     {
       "title": "All-on-4 全口植牙的植體傾角",
       "titleEn": "Implant angulation in All-on-4 restorations",
-      "body": "模型分別施加 200 N 垂直與 250 N 斜向負荷。在斜向負荷下，調整傾角後的模型顯示植體周圍應力降低約 4–16%，整體位移降低約 11%。",
+      "body": "模型分別施加 200 N 垂直與 250 N 斜向負荷。在斜向負荷下，調整傾角後的模型顯示植體周圍應力降低約 4–12%，整體位移降低約 11%。",
       "bodyEn": "We modeled vertical (200 N) and oblique (250 N) loading. Under oblique loading, optimized angles reduced peri-implant stress by about 4–16% and overall displacement by about 11% in the model.",
       "area": "牙科",
       "doi": "10.1016/j.jds.2026.01.017",
       "featured": true,
-      "captions": "全口模型／植體傾角／應力分布",
-      "captionsEn": "Full arch／Implant angles／Stress map"
+      "captions": "全口 All-on-4 模型／力學測試／牙根最佳化角度",
+      "captionsEn": "All-on-4 implant (A) All-on-4 and mandible models (B) Finite element (FE) model／Mechanical testing of an all-on-4 implant／Implant angle in the original and optimization groups",
+      "img1": "/uploads/all-on-4-1.jpg",
+      "img2": "/uploads/all-on-4-2.jpg",
+      "img3": "/uploads/all-on-4-3.jpg"
     },
     {
       "title": "齒顎矯正微型骨釘的植入參數",
