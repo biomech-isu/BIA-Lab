@@ -91,8 +91,11 @@
       "area": "顱顏重建",
       "doi": "10.1016/j.joms.2021.11.022",
       "featured": true,
-      "captions": "缺損模型／重建骨板／骨骼應變",
-      "captionsEn": "Defect model／Plate／Bone strain"
+      "captions": "下顎重建骨板實體模型 (左)傳統重建骨板 (右)3D列印骨板／力學實驗／骨板應力分布 (上)傳統重建骨板 (下)3D列印重建骨板",
+      "captionsEn": "Mandible model with the traditional reconstruction plate (left) and self-designed reconstruction plate (right)／Mechanical testing／Stress distribution in the traditional reconstruction plate (Up) and self-designed reconstruction plate (Down)",
+      "img1": "/uploads/3dp-mandible-1.jpg",
+      "img2": "/uploads/3dp-mandible-2.jpg",
+      "img3": "/uploads/3dp-mandible-3.jpg"
     },
     {
       "title": "下顎髁突頸部骨折的單板與雙板固定",
