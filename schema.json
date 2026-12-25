@@ -490,37 +490,64 @@
     ]
   },
   "members": {
-    "name": "成員與校友",
+    "name": "公開成員與校友",
     "list": true,
     "fields": [
       {
         "name": "title",
-        "label": "中文名稱",
-        "type": "string",
-        "required": true
-      },
-      {
-        "name": "titleEn",
-        "label": "英文名稱",
+        "label": "公開姓名",
         "type": "string",
         "required": true
       },
       {
         "name": "role",
         "label": "身分",
-        "type": "string",
-        "required": true
+        "type": "select",
+        "required": true,
+        "options": {
+          "values": [
+            "博士生",
+            "碩士生",
+            "大學部專題生",
+            "研究助理",
+            "博士後研究員",
+            "訪問學者",
+            "交換生",
+            "其他"
+          ]
+        }
       },
       {
-        "name": "roleEn",
-        "label": "英文身分",
+        "name": "status",
+        "label": "狀態",
+        "type": "select",
+        "required": true,
+        "options": {
+          "values": [
+            "在學",
+            "已畢業",
+            "已離開",
+            "在職",
+            "訪問中"
+          ]
+        }
+      },
+      {
+        "name": "year",
+        "label": "畢業年度（已畢業者填西元四碼）",
         "type": "string",
-        "required": true
+        "required": false
       },
       {
         "name": "body",
-        "label": "研究題目",
+        "label": "論文或專題題目（已畢業的碩博士、專題生請填）",
         "type": "text",
+        "required": false
+      },
+      {
+        "name": "titleEn",
+        "label": "英文姓名",
+        "type": "string",
         "required": false
       },
       {
@@ -531,8 +558,176 @@
       },
       {
         "name": "photo",
-        "label": "照片",
+        "label": "個人照片（直式 4 比 5）",
         "type": "image",
+        "required": false
+      },
+      {
+        "name": "slug",
+        "label": "固定網址代號（小寫英數或連字號，留白自動產生）",
+        "type": "string",
+        "required": false
+      },
+      {
+        "name": "department",
+        "label": "系所",
+        "type": "string",
+        "required": false
+      },
+      {
+        "name": "start",
+        "label": "入學年",
+        "type": "string",
+        "required": false
+      },
+      {
+        "name": "thesis",
+        "label": "學位論文網址（https）",
+        "type": "string",
+        "required": false
+      },
+      {
+        "name": "area",
+        "label": "研究領域",
+        "type": "select",
+        "required": false,
+        "options": {
+          "values": [
+            "骨科創傷",
+            "脊椎",
+            "牙科",
+            "顱顏重建",
+            "醫材開發",
+            "研究方法",
+            "生醫材料",
+            "其他"
+          ]
+        }
+      },
+      {
+        "name": "methods",
+        "label": "研究方法",
+        "type": "string",
+        "required": false
+      },
+      {
+        "name": "keywords",
+        "label": "研究關鍵字",
+        "type": "string",
+        "required": false
+      },
+      {
+        "name": "abstract",
+        "label": "研究摘要",
+        "type": "text",
+        "required": false
+      },
+      {
+        "name": "advisor",
+        "label": "共同指導教授",
+        "type": "string",
+        "required": false
+      },
+      {
+        "name": "figure",
+        "label": "研究代表圖（橫式 3 比 2）",
+        "type": "image",
+        "required": false
+      },
+      {
+        "name": "caption",
+        "label": "研究圖說",
+        "type": "string",
+        "required": false
+      },
+      {
+        "name": "doi",
+        "label": "已確認期刊 DOI（多筆用空格分隔）",
+        "type": "text",
+        "required": false
+      },
+      {
+        "name": "conference",
+        "label": "研討會成果",
+        "type": "text",
+        "required": false
+      },
+      {
+        "name": "patent",
+        "label": "專利號（多筆用全形分號分隔）",
+        "type": "string",
+        "required": false
+      },
+      {
+        "name": "award",
+        "label": "獲獎紀錄",
+        "type": "string",
+        "required": false
+      },
+      {
+        "name": "path",
+        "label": "畢業去向",
+        "type": "string",
+        "required": false
+      },
+      {
+        "name": "industry",
+        "label": "產業類別",
+        "type": "string",
+        "required": false
+      },
+      {
+        "name": "employer",
+        "label": "現職單位",
+        "type": "string",
+        "required": false
+      },
+      {
+        "name": "job",
+        "label": "職稱",
+        "type": "string",
+        "required": false
+      },
+      {
+        "name": "education",
+        "label": "後續升學",
+        "type": "string",
+        "required": false
+      },
+      {
+        "name": "story",
+        "label": "校友分享",
+        "type": "text",
+        "required": false
+      },
+      {
+        "name": "advice",
+        "label": "給學弟妹的話",
+        "type": "text",
+        "required": false
+      },
+      {
+        "name": "linkedin",
+        "label": "LinkedIn 網址（https）",
+        "type": "string",
+        "required": false
+      },
+      {
+        "name": "orcid",
+        "label": "ORCID 網址（https）",
+        "type": "string",
+        "required": false
+      },
+      {
+        "name": "scholar",
+        "label": "Google 學術網址（https）",
+        "type": "string",
+        "required": false
+      },
+      {
+        "name": "updated",
+        "label": "資料更新日期",
+        "type": "string",
         "required": false
       }
     ]
@@ -712,6 +907,36 @@
         "name": "url",
         "label": "專利資料連結（https）",
         "type": "string",
+        "required": false
+      }
+    ]
+  },
+  "mentoring": {
+    "name": "指導學生統計",
+    "list": false,
+    "fields": [
+      {
+        "name": "asof",
+        "label": "統計日期（YYYY-MM-DD，經授權後填入即顯示，空白隱藏。僅輸入已可公開的統計）",
+        "type": "string",
+        "required": false
+      },
+      {
+        "name": "current",
+        "label": "在學研究生人數",
+        "type": "number",
+        "required": false
+      },
+      {
+        "name": "masters",
+        "label": "歷屆碩士畢業人數",
+        "type": "number",
+        "required": false
+      },
+      {
+        "name": "phds",
+        "label": "歷屆博士畢業人數",
+        "type": "number",
         "required": false
       }
     ]

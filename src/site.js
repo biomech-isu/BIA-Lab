@@ -2,6 +2,29 @@
 $('#menu').onclick=ev=>ev.target.setAttribute('aria-expanded',$('nav').classList.toggle('open'))
 all('[data-filter]').forEach(b=>b.onclick=()=>{all('[data-filter]').forEach(x=>x.setAttribute('aria-pressed',x===b));all('.study').forEach(x=>x.hidden=!!b.dataset.filter&&x.dataset.area!==b.dataset.filter)})
 all('.copy').forEach(b=>b.onclick=async()=>{let r=b.closest('article').dataset.ref;try{await navigator.clipboard.writeText(r);b.textContent=en?'Copied':'已複製'}catch{prompt(en?'Copy citation':'請複製引用',r)}})
+if($('#draft')){
+ const href=$('#draft').href
+ $('#changes').oninput=()=>$('#draft').href=href+'&body='+encodeURIComponent($('#changes').value)
+}
+if($('#findPeople')){
+ const box=$('#members'),list=all('.member'),filters=all('[data-select]'),search=$('#findPeople')
+ let group=''
+ const redraw=()=>{
+ let n=0
+ for(const el of list){
+ let data=JSON.parse(el.dataset.info),hay=(el.textContent+' '+Object.values(data).join(' ')).toLowerCase()
+ el.hidden=Boolean(group&&data.group!==group||filters.some(x=>x.value&&data[x.dataset.select]!==x.value)||search.value.trim().toLowerCase().split(/\s+/).some(q=>!hay.includes(q)))
+ if(!el.hidden)n++
+ }
+ $('#found').textContent=en?n+' of '+list.length+' public profiles':'符合 '+n+' 人，共 '+list.length+' 筆公開資料'
+ all('[data-group]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.group===group))
+ }
+ filters.forEach(x=>x.onchange=redraw);search.oninput=redraw
+ all('[data-group]').forEach(b=>b.onclick=()=>{group=b.dataset.group;redraw()})
+ $('#clearPeople').onclick=()=>{group='';filters.forEach(x=>x.value='');search.value='';redraw()}
+ for(let b of [$('#cards'),$('#rows')])b.onclick=()=>{box.classList.toggle('list',b.id==='rows');for(let other of [$('#cards'),$('#rows')])other.setAttribute('aria-pressed',b===other)}
+ redraw()
+}
 if(!$('#query'))return
 const rows=all('.paper'),params=new URLSearchParams(location.search),fields=['year','area','kind'];let shown
 function update(){let q=$('#query').value.toLowerCase().trim().split(/\s+/);shown=rows.filter(x=>{let text=(x.innerText+' '+x.textContent+' '+x.dataset.key).toLowerCase();return !(x.hidden=!q.every(w=>text.includes(w))||fields.some(f=>$('#'+f).value&&$('#'+f).value!=x.dataset[f]))})
