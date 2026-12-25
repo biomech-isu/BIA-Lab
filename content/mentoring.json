@@ -1,1 +1,98 @@
-{}
+{
+  "asof": "2026-12-25",
+  "current": 5,
+  "masters": 23,
+  "phds": 2,
+  "years": [
+    {
+      "label": "2006",
+      "count": 1
+    },
+    {
+      "label": "2007",
+      "count": 1
+    },
+    {
+      "label": "2010",
+      "count": 2
+    },
+    {
+      "label": "2011",
+      "count": 1
+    },
+    {
+      "label": "2012",
+      "count": 1
+    },
+    {
+      "label": "2013",
+      "count": 2
+    },
+    {
+      "label": "2015",
+      "count": 2
+    },
+    {
+      "label": "2016",
+      "count": 3
+    },
+    {
+      "label": "2017",
+      "count": 3
+    },
+    {
+      "label": "2020",
+      "count": 2
+    },
+    {
+      "label": "2021",
+      "count": 1
+    },
+    {
+      "label": "2022",
+      "count": 2
+    },
+    {
+      "label": "2023",
+      "count": 2
+    },
+    {
+      "label": "2025",
+      "count": 1
+    },
+    {
+      "label": "2026",
+      "count": 1
+    }
+  ],
+  "fields": [
+    {
+      "label": "顱顏重建",
+      "count": 7
+    },
+    {
+      "label": "牙科",
+      "count": 5
+    },
+    {
+      "label": "骨科創傷",
+      "count": 5
+    },
+    {
+      "label": "脊椎",
+      "count": 3
+    },
+    {
+      "label": "醫材開發",
+      "count": 3
+    },
+    {
+      "label": "生醫材料",
+      "count": 1
+    },
+    {
+      "label": "研究方法",
+      "count": 1
+    }
+  ]
+}
